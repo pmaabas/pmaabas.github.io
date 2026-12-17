@@ -1,1 +1,82 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>การดุลสมการ - Chembook</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="site-header"></div>
 
+  <h1>การดุลสมการเคมี</h1>
+  <p>สมการเคมีที่ถูกต้องต้องมีจำนวนอะตอมของแต่ละธาตุ <strong>เท่ากัน</strong> ทั้งสองข้างของลูกศร ตามกฎการอนุรักษ์มวล</p>
+
+  <h2>วิธีดุลสมการ</h2>
+  <ol>
+    <li>เขียนสูตรเคมีของสารตั้งต้นและผลิตภัณฑ์ให้ถูกต้อง</li>
+    <li>นับจำนวนอะตอมของแต่ละธาตุทั้งสองข้าง</li>
+    <li>ใส่ตัวเลขหน้าสูตร (<strong>สัมประสิทธิ์</strong>) เพื่อทำให้จำนวนอะตอมเท่ากัน</li>
+    <li>เริ่มจากธาตุที่อยู่ในสารน้อยชนิดที่สุด และเก็บ H กับ O ไว้ดุลทีหลัง</li>
+    <li>นับอะตอมทั้งสองข้างอีกครั้งเพื่อตรวจสอบ</li>
+  </ol>
+
+  <p class="note"><strong>ข้อควรจำ:</strong> เปลี่ยนได้เฉพาะ <em>ตัวเลขหน้าสูตร</em> เท่านั้น ห้ามเปลี่ยนตัวเลขห้อยในสูตร เพราะจะทำให้เป็นสารคนละชนิด เช่น H<sub>2</sub>O เปลี่ยนเป็น H<sub>2</sub>O<sub>2</sub> ไม่ได้</p>
+
+  <h2>ตัวอย่าง</h2>
+  <p>ลองดุลสมการเองก่อน แล้วคลิกที่ข้อเพื่อดูเฉลย</p>
+
+  <details>
+    <summary>ตัวอย่างที่ 1: H<sub>2</sub> + O<sub>2</sub> → H<sub>2</sub>O</summary>
+    <p><strong>เฉลย:</strong></p>
+    <p class="equation">2H<sub>2</sub> + O<sub>2</sub> → 2H<sub>2</sub>O</p>
+    <p><strong>วิธีทำ:</strong></p>
+    <ol>
+      <li>O ซ้ายมี 2 ขวามี 1 จึงใส่ 2 หน้า H<sub>2</sub>O</li>
+      <li>ตอนนี้ H ขวามี 4 ซ้ายมี 2 จึงใส่ 2 หน้า H<sub>2</sub></li>
+      <li>ตรวจสอบ: H = 4 และ 4, O = 2 และ 2</li>
+    </ol>
+  </details>
+
+  <details>
+    <summary>ตัวอย่างที่ 2: N<sub>2</sub> + H<sub>2</sub> → NH<sub>3</sub></summary>
+    <p><strong>เฉลย:</strong></p>
+    <p class="equation">N<sub>2</sub> + 3H<sub>2</sub> → 2NH<sub>3</sub></p>
+    <p><strong>วิธีทำ:</strong></p>
+    <ol>
+      <li>N ซ้ายมี 2 ขวามี 1 จึงใส่ 2 หน้า NH<sub>3</sub></li>
+      <li>ตอนนี้ H ขวามี 6 จึงใส่ 3 หน้า H<sub>2</sub></li>
+      <li>ตรวจสอบ: N = 2 และ 2, H = 6 และ 6</li>
+    </ol>
+  </details>
+
+  <details>
+    <summary>ตัวอย่างที่ 3: CH<sub>4</sub> + O<sub>2</sub> → CO<sub>2</sub> + H<sub>2</sub>O</summary>
+    <p><strong>เฉลย:</strong></p>
+    <p class="equation">CH<sub>4</sub> + 2O<sub>2</sub> → CO<sub>2</sub> + 2H<sub>2</sub>O</p>
+    <p><strong>วิธีทำ:</strong></p>
+    <ol>
+      <li>C ซ้ายและขวามี 1 เท่ากันแล้ว</li>
+      <li>H ซ้ายมี 4 ขวามี 2 จึงใส่ 2 หน้า H<sub>2</sub>O</li>
+      <li>ตอนนี้ O ขวามี 2 + 2 = 4 จึงใส่ 2 หน้า O<sub>2</sub></li>
+      <li>ตรวจสอบ: C = 1 และ 1, H = 4 และ 4, O = 4 และ 4</li>
+    </ol>
+  </details>
+
+  <details>
+    <summary>ตัวอย่างที่ 4: Fe + O<sub>2</sub> → Fe<sub>2</sub>O<sub>3</sub></summary>
+    <p><strong>เฉลย:</strong></p>
+    <p class="equation">4Fe + 3O<sub>2</sub> → 2Fe<sub>2</sub>O<sub>3</sub></p>
+    <p><strong>วิธีทำ:</strong></p>
+    <ol>
+      <li>O ซ้ายมี 2 ขวามี 3 ตัวคูณร่วมน้อยคือ 6 จึงใส่ 3 หน้า O<sub>2</sub> และ 2 หน้า Fe<sub>2</sub>O<sub>3</sub></li>
+      <li>ตอนนี้ Fe ขวามี 2 × 2 = 4 จึงใส่ 4 หน้า Fe</li>
+      <li>ตรวจสอบ: Fe = 4 และ 4, O = 6 และ 6</li>
+    </ol>
+  </details>
+
+  <p><a href="lessons.html">← กลับไปหน้าหัวข้อ</a></p>
+
+  <script src="include.js"></script>
+</body>
+</html>
